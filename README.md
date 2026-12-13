@@ -7,7 +7,8 @@ Bayesian nonparametric latent block models for count data co-clustering: a Gamma
 ## Installation  
    
 ```bash  
-cd DiscreteNPLBM  
+git clone https://github.com/redakhoufache/nplbm-count.git
+cd nplbm-count
 python -m venv venv  
 source venv/bin/activate  
 pip install --upgrade pip setuptools wheel  
