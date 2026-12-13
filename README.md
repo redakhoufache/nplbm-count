@@ -1,4 +1,4 @@
- # DiscreteNPLBM  
+#  NPLBM  for count data
    
 Official code for the paper **"Bayesian Nonparametric Latent Block Models for Count Data"**, accepted at **AAAI 2027** (Montréal, Canada).  
    
